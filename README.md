@@ -146,14 +146,11 @@ Deployed publicly via Streamlit Cloud: *Include the link later!*
 
 ## Run this project locally 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/Bestine/FinGuard-ML.git
-cd FinGuard-ML
 
-# 2. Install dependencies
+# 1. Install dependencies
 pip install -r requirements.txt
 
-# 3. Run the Streamlit dashboard
+# 2. Run the Streamlit dashboard
 streamlit run dashboard/app/py
 ```
 
