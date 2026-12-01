@@ -1,10 +1,10 @@
-# FinGuard - ML: AI-Powered Fraud Detection System 
+ AI-Powered Fraud Detection System 
 
 "Real-Time Financial Anomaly Detection using Machine Learning & Explainable AI!"
 
 ## Project Overview
 
-**FinGuard-ML** is an AI-powered fraud detection system designed to identify suspicious financial transactions in real time.
+It is an AI-powered fraud detection system designed to identify suspicious financial transactions in real time.
 The project replicates a real-world financial risk pipeline — from raw data ingestion to machine learning modeling, interpretability, and interactive visualization.
 
 With the increasing volume of digital payments and online transactions, fraud detection has become one of the most critical challenges in the financial industry. FinGuard leverages machine learning and explainable AI to detect unusual behavior patterns that may indicate fraud, thus helping institutions reduce financial losses, enhance compliance, and increase trust.
@@ -16,8 +16,7 @@ In modern finance, millions of transactions happen every minute. Traditional rul
 - Missed fraudulent transactions (false negatives)
 - Unnecessary alerts for legitimate users (false positives)
 - Financial losses, compliance risks, and poor customer experience
-
-FinGuard-ML solves this by applying machine learning models that learn from transaction patterns and automatically flag anomalies — while explaining why each transaction is considered suspicious.
+It solves this by applying machine learning models that learn from transaction patterns and automatically flag anomalies — while explaining why each transaction is considered suspicious.
 
 ## Project Objectives 
 
@@ -169,9 +168,6 @@ streamlit run dashboard/app/py
 | **Real-Time Inference**     | Integrate Kafka or Celery for live fraud monitoring                                                   |
 | **UI Expansion**            | Add role-based access (analyst, admin) and visualization filters                                      |
 
-## 📜 License
-
-This project is licensed under the MIT License — you are free to use, modify, and distribute it with attribution.
 
 ## Acknowledgements
 
@@ -179,10 +175,3 @@ This project is licensed under the MIT License — you are free to use, modify, 
 - Streamlit community for dashboard inspiration
 - SHAP & LIME teams for explainable AI tools
 
-## Author
-
-Bestine Okinda 
-
-Data Scientist | Machine Learning Engineer | GenAI Specialist
-
-Kenya | [LinkedIn](https://www.linkedin.com/in/bestine-okinda-a429571a2/) | [Website](https://bestineokinda.carrd.co/)
